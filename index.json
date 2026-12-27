@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Coord-JC plugin",
+    "zh": "Coord-JC 插件"
+  },
+  "plugins": [
+    {
+      "name": "@local/joint-work",
+      "title": {
+        "en": "Coord-JC plugin",
+        "zh": "Coord-JC 插件"
+      },
+      "author": "Prime-Y01",
+      "homepage": "https://github.com/Prime-Y01/Coord-JC",
+      "description": {
+        "en": "Collaborating models, shared image observations, and work records in a DSH conversation.",
+        "zh": "在 DSH 普通对话中组织多个模型、分配识图工作并查看协作记录。"
+      },
+      "repository": {
+        "url": "https://github.com/Prime-Y01/Coord-JC"
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1798335424,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Prime-Y01/Coord-JC",
+            "commit": "df9846f3d53b01e351df8042f20725490af5593d"
+          },
+          "engines": {
+            "dsh": "0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

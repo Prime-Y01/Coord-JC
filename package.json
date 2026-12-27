@@ -1,0 +1,37 @@
+{
+  "name": "@local/joint-work",
+  "version": "0.3.3",
+  "description": "Coord-JC (coordinated-joint collaboration) brings multi-model assistance and vision routing to an ordinary DSH conversation.",
+  "author": "Prime-Y01",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Prime-Y01/Coord-JC.git" },
+  "homepage": "https://github.com/Prime-Y01/Coord-JC#readme",
+  "bugs": { "url": "https://github.com/Prime-Y01/Coord-JC/issues" },
+  "scripts": { "test": "node --test test/*.mjs *.test.*" },
+  "private": true,
+  "type": "module",
+  "engines": { "dsh": "0.4.0-rc.1" },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["board.js", "chat.js", "client.js", "engine.js", "index.js", "runtime.js", "session-usage.js", "vision.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "external": ["@deepseek-ai/dsh-client-ui-primitives/client"],
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Coord-JC (coordinated-joint collaboration)",
+    "description": "Choose team members beside the session composer. Open the collaboration workspace to follow assignments, questions, replies, visible outputs, and input and output token counts. Member calls can incur charges from their selected providers. Images assigned to a vision member are sent to its provider. Disabling the plugin removes the team controls and workspace."
+  }
+}

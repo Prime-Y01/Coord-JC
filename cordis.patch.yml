@@ -1,0 +1,4 @@
+- insert:
+    - id: joint-work
+      name: '@local/joint-work'
+      config: {}
